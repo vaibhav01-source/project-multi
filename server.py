@@ -113,4 +113,4 @@ def research(topic: str = Query("", max_length=300)):
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run("server_fastapi:app", host="0.0.0.0", port=8000)
+    uvicorn.run("server:app", host="0.0.0.0", port=8000)
